@@ -10,6 +10,7 @@
 
 - Have one experiment activity that acts as a skeleton, and then use a different fragment for conducting trials based on what type the experiment is.
 
+- 4 different constructors for Trial class that handle each type of experiment.
 
 
 
