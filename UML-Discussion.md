@@ -6,6 +6,8 @@
 
 - we decided to make an interface for the 4 different types of experiment activities.
 
+- when message is deleted keep it, but replace it's text with "[DELETED]".
+
 
 
 
