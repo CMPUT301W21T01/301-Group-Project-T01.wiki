@@ -8,6 +8,8 @@
 
 - when message is deleted keep it, but replace it's text with "[DELETED]".
 
+- Have one experiment activity that acts as a skeleton, and then use a different fragment for conducting trials based on what type the experiment is.
+
 
 
 
