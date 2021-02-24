@@ -4,6 +4,8 @@
 
 - when app launches we will generate a random user name that can be later changed in settings. This user name will be shown in chat messages.
 
+- we decided to make an interface for the 4 different types of experiment activities.
+
 
 
 
