@@ -2,4 +2,8 @@
 
 - using experiment controller twice. Once for the list of exps your subscribed to and one for all of the exps
 
+- when app launches we will generate a random user name that can be later changed in settings. This user name will be shown in chat messages.
+
+
+
 
