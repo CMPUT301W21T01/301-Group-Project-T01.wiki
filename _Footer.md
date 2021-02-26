@@ -1,0 +1,1 @@
+Open in new tab to zoom.
