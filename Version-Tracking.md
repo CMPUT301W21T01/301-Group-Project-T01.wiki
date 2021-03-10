@@ -1,7 +1,8 @@
+Git Merge and branches
 
-       Experiment Fragment 
-     /                    \
-Main                       ------
-     \                    /
-      Database Connection
+         Experiment Fragment 
+        /                    \
+Main---                       ------
+        \                    /
+          Database Connection
 
