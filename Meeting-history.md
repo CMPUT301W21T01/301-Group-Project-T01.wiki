@@ -1,9 +1,11 @@
 -March 2nd 2021 [6:40PM-7:35PM]: Created project files and setup database.  
 
--March 7th 2021 [8:00PM-9:15PM]: Split up responsibilities.   
+-March 7th 2021 [8:00PM-9:15PM]: Split up responsibilities, decided to work as 3 teams of 2 a la XP: Riley-Kenny, Carter-Byron, Shafin-Ryan
 
--March 9th 2021 [6:10PM-3AM]: Setting up database.  
+-March 9th 2021 [6:10PM-3AM]: Setting up database, initializing User and Experiment collections necessary to store data.
+
+-March 13th 2021 [2:00PM-9:00PM]: Kenny and Riley finished Search and 2/3rds of User Profile
 
 -March 14th 2021: Carter and Byron finished QR Scanning together
 
--March 16th 2021 [6:15]: Merged QR code scanning ability to Main, Merged Exp Activity to Main, Discussed what needs to be done before Friday submission
+-March 16th 2021 [6:15]: Merged QR code scanning ability to Main, merged expActivity to Main, merged Search to main, discussed what needs to be done before Friday submission
