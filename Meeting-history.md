@@ -9,3 +9,6 @@
 -March 14th 2021: Carter and Byron finished QR Scanning together
 
 -March 16th 2021 [6:15]: Merged QR code scanning ability to Main, merged expActivity to Main, merged Search to main, discussed what needs to be done before Friday submission
+
+
+-March 18th 2021 [8:00 PM - 12:00 PM]: Wrote up UI tests, finished and merged QR code activity to main, fixed issues TA found in our UML and storyboard.
