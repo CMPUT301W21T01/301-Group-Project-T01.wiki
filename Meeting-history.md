@@ -14,4 +14,4 @@
 
 - April 05 2021 [8:00 PM]: Group meeting, split up remaining tasks and discussed what needs to be improved and fixed regarding the TA's feedback 
 
-- April 06 2021 [10:00 PM - 12 30 AM] : finished trials, locations, and map activity and made a pull request. Stats is being worked on.
+- April 06 2021 [10:00 PM - 1230 AM]: finished trials, locations, and map activity and made a pull request. Stats is being worked on.
