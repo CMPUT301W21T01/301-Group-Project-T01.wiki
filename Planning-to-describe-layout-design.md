@@ -1,4 +1,4 @@
-**Home Screen**
+## Home Screen
 
 -Browse experiments [main tab] (Counts, Binomial Trials, Non-negative integer counts, measurement trials) 
 
@@ -18,7 +18,7 @@
 
 
 
-**Counts Experiment screen (from home screen) **
+## Counts Experiment screen (from home screen) 
 
 -Conduct trials tab
 
@@ -33,7 +33,7 @@
 -Generate QR code
 
 
-**Binomial Experiment screen (from home screen) **
+## Binomial Experiment screen (from home screen) 
 
 -Conduct trials tab
 
