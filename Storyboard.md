@@ -1,4 +1,4 @@
-## Final Storyboard
+## Storyboard v3 (Final)
 ![](https://github.com/CMPUT301W21T01/301-Group-Project-T01/blob/main/doc/final%20storyboard.png)
 ## Storyboard v2
 ![](https://github.com/CMPUT301W21T01/301-Group-Project-T01/blob/main/doc/storyboardv2.png)
