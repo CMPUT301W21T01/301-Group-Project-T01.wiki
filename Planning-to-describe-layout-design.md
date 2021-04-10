@@ -18,7 +18,7 @@
 
 
 
-## Counts Experiment screen (from home screen) 
+## Counts Experiment Screen (from home screen) 
 
 -Conduct trials tab
 
@@ -33,7 +33,7 @@
 -Generate QR code
 
 
-## Binomial Experiment screen (from home screen) 
+## Binomial Experiment Screen (from home screen) 
 
 -Conduct trials tab
 
@@ -48,7 +48,7 @@
 -Generate QR code
 
 
-**Non-negative int Experiment screen (from home screen) **
+## Non-Negative Int Experiment Screen (from home screen) 
 
 -Conduct trials tab
 
@@ -61,7 +61,7 @@
 -Generate QR code
 
 
-**Measurement trials Experiment screen (from home screen)**
+## Measurement Trials Experiment Ccreen (from home screen)
 
 -Conduct trials tab
 
@@ -74,12 +74,12 @@
 -Generate QR code
 
 
-**Chat screen (from an experiment activity)**
+## Chat screen (from an experiment activity)
  
 -ui like eclass forums or something idk
 
 
-**Settings screen (from home)**
+**Settings Screen (from home)**
 
 -Location 
 
@@ -87,5 +87,6 @@
 
 -Stats activity [from experiment screen]
 
+## Graph Idea
 
-WINNER: one activity and the xml dynamically changes depending on comparisons with the intent    imageView (graphView library)
+One activity and the XML dynamically changes depending on comparisons with the intent imageView (graphView library)
